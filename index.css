@@ -1,0 +1,39 @@
+h1{
+    color: bisque;
+}
+h2{
+    color: brown;
+}
+h3{
+    color: blue;
+}
+h4{
+    color: aquamarine;
+}
+h5{
+    color: cadetblue;
+}
+h6{
+    color: crimson;
+}
+.premierp{
+    color: rgb(161, 147, 18);
+}
+.deuxiemep{
+    color: orange;
+}
+.span1{
+    color: darkcyan;
+}
+.span2{
+ color: darkgreen;
+}
+.imageun{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.image2{
+    width: 100px;
+    height: 100px;
+}
